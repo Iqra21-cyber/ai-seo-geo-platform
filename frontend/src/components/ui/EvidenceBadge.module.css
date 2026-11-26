@@ -1,0 +1,43 @@
+/* ==========================================================================
+   EvidenceBadge — Evidence-type chip with icon
+   Types: observed | simulated | rule | model estimate | experimental
+   ========================================================================== */
+
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: var(--weight-bold);
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+/* ── Evidence Types ─────────────────────────────── */
+
+.observed {
+  background-color: var(--color-evidence-observed-bg);
+  color: var(--color-evidence-observed-text);
+}
+
+.simulated {
+  background-color: var(--color-evidence-simulated-bg);
+  color: var(--color-evidence-simulated-text);
+}
+
+.rule {
+  background-color: var(--color-evidence-rule-bg);
+  color: var(--color-evidence-rule-text);
+}
+
+.model {
+  background-color: var(--color-evidence-model-bg);
+  color: var(--color-evidence-model-text);
+}
+
+.experimental {
+  background-color: var(--color-evidence-experimental-bg);
+  color: var(--color-evidence-experimental-text);
+}

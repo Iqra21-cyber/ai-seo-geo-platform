@@ -1,0 +1,153 @@
+/* ==========================================================================
+   ActionPlan — Numbered (#1, #2, #3) action plan with Impact & Effort pills
+   ========================================================================== */
+
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: var(--text-helper);
+  color: var(--color-text-2);
+  margin-top: 2px;
+}
+
+.formula {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: var(--text-xs);
+  color: var(--color-text-3);
+  background-color: var(--color-surface-subtle);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.tabsSpacing {
+  margin-bottom: var(--space-4);
+}
+
+.recList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.recCard {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+  transition: border-color var(--duration-fast) var(--ease-default);
+}
+
+.recCard:hover {
+  border-color: var(--color-border-control);
+}
+
+.recRankBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand-hover);
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  flex-shrink: 0;
+}
+
+.recBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.recHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.recTitle {
+  font-size: 16px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+}
+
+.recPills {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.recDesc {
+  font-size: var(--text-base);
+  color: var(--color-text-2);
+  margin-bottom: var(--space-2);
+  line-height: 1.5;
+}
+
+.recMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  font-size: var(--text-xs);
+  color: var(--color-text-3);
+}
+
+/* ── 30-60-90 Roadmap Grid ──────────────────────── */
+
+.roadmapGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-4);
+}
+
+.roadmapCol {
+  background-color: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  border-top-width: 4px;
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+}
+
+.colBrand   { border-top-color: var(--color-brand); }
+.colInfo    { border-top-color: var(--color-info); }
+.colSuccess { border-top-color: var(--color-success); }
+
+.colTitle {
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+}
+
+.colList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-inline-start: var(--space-4);
+  list-style: disc;
+  font-size: var(--text-helper);
+  color: var(--color-text-2);
+}

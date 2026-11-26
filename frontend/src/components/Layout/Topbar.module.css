@@ -1,0 +1,308 @@
+/* ==========================================================================
+   Topbar — 64px Top Bar with Breadcrumb, Search, Lang Pill, Notifications & Avatar
+   ========================================================================== */
+
+.topbar {
+  min-height: var(--topbar-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: 10px var(--page-padding);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  flex-wrap: wrap;
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.mobileMenuBtn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .mobileMenuBtn {
+    display: inline-flex;
+  }
+}
+
+/* ── Breadcrumb ("Workspace › Page") ───────────── */
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--color-text-3);
+}
+
+.breadcrumbLink {
+  color: var(--color-text-3);
+  font-weight: var(--weight-medium);
+  white-space: nowrap;
+}
+
+.breadcrumbCurrent {
+  color: var(--color-text);
+  font-weight: var(--weight-bold);
+  white-space: nowrap;
+}
+
+.breadcrumbSep {
+  color: var(--color-text-3);
+  flex-shrink: 0;
+}
+
+/* ── Right Controls ─────────────────────────────── */
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+/* ── Search Box ─────────────────────────────────── */
+
+.searchBox {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  inset-inline-start: 12px;
+  color: var(--color-text-3);
+  pointer-events: none;
+}
+
+.searchInput {
+  height: 40px;
+  width: 220px;
+  padding-inline: 36px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-canvas);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 13px;
+  transition:
+    border-color var(--duration-fast) var(--ease-default),
+    background-color var(--duration-fast) var(--ease-default);
+}
+
+.searchInput::placeholder {
+  color: var(--color-text-3);
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--color-brand);
+  background-color: var(--color-surface);
+}
+
+/* ── Language Pill (EN / اردو / Roman) ─────────── */
+
+.langGroup {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-canvas);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: 3px;
+}
+
+.langOption {
+  border: none;
+  background: transparent;
+  color: var(--color-text-2);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: var(--weight-bold);
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition:
+    background-color var(--duration-fast) var(--ease-default),
+    color var(--duration-fast) var(--ease-default);
+}
+
+.langOption:hover {
+  color: var(--color-brand);
+}
+
+.langOptionActive {
+  background-color: var(--color-brand);
+  color: #FFFFFF;
+}
+
+/* ── Extension & Mode Buttons ───────────────────── */
+
+.extBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  padding-inline: 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+}
+
+.extBtn:hover {
+  background-color: var(--color-surface-subtle);
+  border-color: var(--color-border-control);
+}
+
+.extBtnVerified {
+  background-color: var(--color-success-soft);
+  color: var(--color-success-text);
+  border-color: var(--color-success);
+}
+
+.extIcon {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.statusChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  padding-inline: 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: var(--weight-bold);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.statusDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.statusMock {
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand-hover);
+  border-color: transparent;
+}
+
+.statusMock .statusDot {
+  background-color: var(--color-brand);
+}
+
+.statusLive {
+  background-color: var(--color-success-soft);
+  color: var(--color-success-text);
+  border-color: transparent;
+}
+
+.statusLive .statusDot {
+  background-color: var(--color-success);
+}
+
+/* ── Icon Buttons, Copilot & Avatar ─────────────── */
+
+.iconBtn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text-2);
+  cursor: pointer;
+  transition:
+    background-color var(--duration-fast) var(--ease-default),
+    color var(--duration-fast) var(--ease-default);
+}
+
+.iconBtn:hover {
+  background-color: var(--color-surface-subtle);
+  color: var(--color-brand);
+}
+
+.notifDot {
+  position: absolute;
+  top: 8px;
+  inset-inline-end: 9px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-brand);
+}
+
+.copilotLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  padding-inline: 14px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand-hover);
+  font-size: 13px;
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease-default);
+}
+
+.copilotLink:hover {
+  background-color: var(--color-brand);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.avatarWrap {
+  display: flex;
+  align-items: center;
+}
+
+.avatarCircle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--gradient-hero);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: var(--weight-bold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}

@@ -1,0 +1,225 @@
+/* ==========================================================================
+   Design Tokens — The Bug Slayers: AI SEO & GEO Platform
+   Lavender Canvas & Royal Purple Enterprise Design System
+   
+   Default: Light theme on :root
+   Dark:    [data-theme="dark"] overrides
+   ========================================================================== */
+
+:root {
+  /* ── Canvas & Surfaces ─────────────────────────────────────────────── */
+  --color-canvas:          #F5F3FB;
+  --color-surface:         #FFFFFF;
+  --color-surface-subtle:  #F5EFFF;
+  --color-surface-sunken:  #EFE8FD;
+
+  /* ── Borders ───────────────────────────────────────────────────────── */
+  --color-border:          #E6E1F2;
+  --color-divider:         #EFEBF8;
+  --color-border-control:  #C4B5FD;
+
+  /* ── Text ──────────────────────────────────────────────────────────── */
+  --color-text:            #1B1530;
+  --color-text-2:          #4A4466;
+  --color-text-3:          #6B6585;
+  --color-text-disabled:   #9CA3AF;
+
+  /* ── Brand Purple ──────────────────────────────────────────────────── */
+  --color-brand:           #6D28D9;
+  --color-brand-hover:     #5B21B6;
+  --color-brand-active:    #4C1D95;
+  --color-brand-soft:      #EFE8FD;
+  --color-brand-tint:      #F5EFFF;
+  --color-on-brand:        #FFFFFF;
+  --gradient-hero:         linear-gradient(135deg, #8B5CF6 0%, #5B21B6 100%);
+
+  /* ── Semantic: Success (#15803D on #DCF5E4) ────────────────────────── */
+  --color-success:         #15803D;
+  --color-success-soft:    #DCF5E4;
+  --color-success-text:    #15803D;
+
+  /* ── Semantic: Warning (#B45309 on #FFE9C7) ────────────────────────── */
+  --color-warning:         #B45309;
+  --color-warning-soft:    #FFE9C7;
+  --color-warning-text:    #B45309;
+
+  /* ── Semantic: Danger (#B91C1C on #FFE0E0) ─────────────────────────── */
+  --color-danger:          #B91C1C;
+  --color-danger-soft:     #FFE0E0;
+  --color-danger-text:     #B91C1C;
+
+  /* ── Tip Box (#7A4A00 on #FFF4DC) ──────────────────────────────────── */
+  --color-tip-bg:          #FFF4DC;
+  --color-tip-text:        #7A4A00;
+
+  /* ── Semantic: Info ────────────────────────────────────────────────── */
+  --color-info:            #6D28D9;
+  --color-info-soft:       #EFE8FD;
+  --color-info-text:       #5B21B6;
+
+  /* ── Evidence Badge Colors ─────────────────────────────────────────── */
+  --color-evidence-observed-bg:        #DCF5E4;
+  --color-evidence-observed-text:      #15803D;
+  --color-evidence-simulated-bg:       #EFE8FD;
+  --color-evidence-simulated-text:     #5B21B6;
+  --color-evidence-rule-bg:            #F3F0FA;
+  --color-evidence-rule-text:          #4A4466;
+  --color-evidence-model-bg:           #F5EFFF;
+  --color-evidence-model-text:         #6D28D9;
+  --color-evidence-experimental-bg:    #FFE9C7;
+  --color-evidence-experimental-text:  #B45309;
+
+  /* ── Score Bands (mapped to semantic) ──────────────────────────────── */
+  --color-score-good:      var(--color-success);
+  --color-score-good-soft: var(--color-success-soft);
+  --color-score-fair:      var(--color-warning);
+  --color-score-fair-soft: var(--color-warning-soft);
+  --color-score-poor:      var(--color-danger);
+  --color-score-poor-soft: var(--color-danger-soft);
+
+  /* ── Chart Palette ─────────────────────────────────────────────────── */
+  --color-chart-1:  #6D28D9;
+  --color-chart-2:  #15803D;
+  --color-chart-3:  #D97706;
+  --color-chart-4:  #8B5CF6;
+  --color-chart-5:  #B91C1C;
+  --color-chart-6:  #4A4466;
+
+  /* ── Spacing (4px base) ────────────────────────────────────────────── */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --card-padding: 22px;
+
+  /* ── Border Radius ─────────────────────────────────────────────────── */
+  --radius-control: 12px;
+  --radius-card:    16px;
+  --radius-modal:   16px;
+  --radius-pill:   999px;
+
+  /* ── Elevation / Shadows ───────────────────────────────────────────── */
+  --shadow-sm:  0 2px 8px rgba(27, 21, 48, 0.04);
+  --shadow-md:  0 8px 24px rgba(109, 40, 217, 0.08);
+  --shadow-lg:  0 16px 40px rgba(109, 40, 217, 0.16);
+
+  /* ── Motion ────────────────────────────────────────────────────────── */
+  --duration-fast:    120ms;
+  --duration-normal:  180ms;
+  --duration-slow:    240ms;
+  --ease-default:     cubic-bezier(0.2, 0, 0, 1);
+
+  /* ── Typography Scale (px) ─────────────────────────────────────────── */
+  --text-xs:         12px;
+  --text-sm:         13px;
+  --text-helper:     14px;
+  --text-base:       15px;
+  --text-lg:         17px;
+  --text-xl:         20px;
+  --text-2xl:        30px;
+  --text-metric:     34px;
+  --text-metric-hero: 52px;
+
+  --leading-xs:      16px;
+  --leading-sm:      20px;
+  --leading-base:    24px;
+  --leading-lg:      24px;
+  --leading-xl:      28px;
+  --leading-2xl:     38px;
+  --leading-metric:  40px;
+
+  /* ── Font Weights ──────────────────────────────────────────────────── */
+  --weight-normal:    400;
+  --weight-medium:    500;
+  --weight-semibold:  600;
+  --weight-bold:      700;
+
+  /* ── Layout ────────────────────────────────────────────────────────── */
+  --sidebar-width:      240px;
+  --sidebar-collapsed:   68px;
+  --topbar-height:       64px;
+  --content-max-width: 1440px;
+  --page-padding:        28px;
+
+  /* ── Control Sizes (Accessibility: >= 44px touch targets) ──────────── */
+  --control-height-primary:  52px;
+  --control-height:          44px;
+  --control-height-compact:  38px;
+  --table-row-height:        48px;
+  --table-row-compact:       40px;
+}
+
+/* ==========================================================================
+   Dark Theme Overrides
+   ========================================================================== */
+
+[data-theme="dark"] {
+  --color-canvas:          #110D1E;
+  --color-surface:         #1A142D;
+  --color-surface-subtle:  #241C3D;
+  --color-surface-sunken:  #151024;
+
+  --color-border:          #312752;
+  --color-divider:         #261E42;
+  --color-border-control:  #5B4894;
+
+  --color-text:            #F5F3FB;
+  --color-text-2:          #C4BBE0;
+  --color-text-3:          #9A8FB8;
+  --color-text-disabled:   #62587D;
+
+  --color-brand:           #8B5CF6;
+  --color-brand-hover:     #A78BFA;
+  --color-brand-active:    #7C3AED;
+  --color-brand-soft:      rgba(139, 92, 246, 0.2);
+  --color-brand-tint:      rgba(139, 92, 246, 0.12);
+  --color-on-brand:        #FFFFFF;
+  --gradient-hero:         linear-gradient(135deg, #7C3AED 0%, #4C1D95 100%);
+
+  --color-success:         #4ADE80;
+  --color-success-soft:    rgba(21, 128, 61, 0.25);
+  --color-success-text:    #86EFAC;
+
+  --color-warning:         #FBBF24;
+  --color-warning-soft:    rgba(180, 83, 9, 0.25);
+  --color-warning-text:    #FDE68A;
+
+  --color-danger:          #F87171;
+  --color-danger-soft:     rgba(185, 28, 28, 0.25);
+  --color-danger-text:     #FCA5A5;
+
+  --color-tip-bg:          rgba(251, 191, 36, 0.16);
+  --color-tip-text:        #FDE68A;
+
+  --color-info:            #A78BFA;
+  --color-info-soft:       rgba(139, 92, 246, 0.2);
+  --color-info-text:       #DDD6FE;
+
+  --color-evidence-observed-bg:        rgba(21, 128, 61, 0.25);
+  --color-evidence-observed-text:      #86EFAC;
+  --color-evidence-simulated-bg:       rgba(139, 92, 246, 0.25);
+  --color-evidence-simulated-text:     #DDD6FE;
+  --color-evidence-rule-bg:            rgba(154, 143, 184, 0.2);
+  --color-evidence-rule-text:          #E2DCF5;
+  --color-evidence-model-bg:           rgba(167, 139, 250, 0.22);
+  --color-evidence-model-text:         #DDD6FE;
+  --color-evidence-experimental-bg:    rgba(180, 83, 9, 0.25);
+  --color-evidence-experimental-text:  #FDE68A;
+
+  --color-chart-1:  #A78BFA;
+  --color-chart-2:  #4ADE80;
+  --color-chart-3:  #FBBF24;
+  --color-chart-4:  #C084FC;
+  --color-chart-5:  #F87171;
+  --color-chart-6:  #C4BBE0;
+
+  --shadow-sm:  0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md:  0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg:  0 16px 40px rgba(0, 0, 0, 0.5);
+}

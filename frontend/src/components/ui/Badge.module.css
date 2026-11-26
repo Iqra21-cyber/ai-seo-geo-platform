@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Badge — Generic status pill
+   Fully rounded (999px), 13px bold, explicit text label
+   Variants: default | success | warning | danger | info | brand
+   Sizes: sm | md
+   ========================================================================== */
+
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: var(--radius-pill);
+  font-weight: var(--weight-bold);
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+/* ── Sizes ──────────────────────────────────────── */
+
+.md {
+  font-size: var(--text-sm);
+  padding: 5px 12px;
+}
+
+.sm {
+  font-size: 12px;
+  padding: 4px 10px;
+}
+
+/* ── Variants ───────────────────────────────────── */
+
+.default {
+  background-color: var(--color-surface-subtle);
+  color: var(--color-text-2);
+}
+
+.success {
+  background-color: var(--color-success-soft);
+  color: var(--color-success-text);
+}
+
+.warning {
+  background-color: var(--color-warning-soft);
+  color: var(--color-warning-text);
+}
+
+.danger {
+  background-color: var(--color-danger-soft);
+  color: var(--color-danger-text);
+}
+
+.info {
+  background-color: var(--color-info-soft);
+  color: var(--color-info-text);
+}
+
+.brand {
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand-hover);
+}

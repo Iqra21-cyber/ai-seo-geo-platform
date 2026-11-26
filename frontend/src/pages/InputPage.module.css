@@ -1,0 +1,599 @@
+/* ==========================================================================
+   InputPage — Overview & New Audit Reference Screens
+   ========================================================================== */
+
+.overviewWrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.newAuditVisible {
+  display: block;
+}
+
+.newAuditQuickSection {
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px dashed var(--color-border);
+}
+
+/* ── 4 Metric Cards Row ─────────────────────────── */
+
+.metricsRow4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+@media (max-width: 1100px) {
+  .metricsRow4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .metricsRow4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Overview Middle Row (Chart Left + Fixes Right) ── */
+
+.overviewMidGrid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: var(--space-5);
+}
+
+@media (max-width: 1024px) {
+  .overviewMidGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cardHeaderRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.cardTitle {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  margin: 0;
+}
+
+.cardSubtitle {
+  font-size: var(--text-helper);
+  color: var(--color-text-2);
+  margin-top: 2px;
+}
+
+.chartBox {
+  width: 100%;
+  height: 250px;
+}
+
+/* ── Top Priority Fixes List (#1, #2, #3) ───────── */
+
+.fixStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.fixRow {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: 12px 14px;
+  border-radius: 12px;
+  background-color: var(--color-canvas);
+  border: 1px solid var(--color-border);
+}
+
+.fixNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand-hover);
+  font-size: 13px;
+  font-weight: var(--weight-bold);
+  flex-shrink: 0;
+}
+
+.fixContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.fixTitle {
+  font-size: 14px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  margin-bottom: 6px;
+  line-height: 1.35;
+}
+
+.fixMetaRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.fixSectionTag {
+  font-size: 12px;
+  color: var(--color-text-3);
+}
+
+/* ── Recent Audits Table ────────────────────────── */
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.th {
+  padding: 12px 16px;
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text-3);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  text-align: start;
+  background-color: var(--color-surface-subtle);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.td {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-divider);
+  vertical-align: middle;
+}
+
+.tr:last-child .td {
+  border-bottom: none;
+}
+
+.alignEnd {
+  text-align: end;
+}
+
+.urlCode {
+  color: var(--color-brand-hover);
+  font-weight: var(--weight-semibold);
+}
+
+.openReportLink {
+  background: none;
+  border: none;
+  color: var(--color-brand);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: var(--weight-bold);
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.openReportLink:hover {
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand-hover);
+}
+
+/* ── New Audit 3-Step Bar ───────────────────────── */
+
+.stepperBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: 14px 20px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  margin-bottom: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.stepItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stepNum {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--color-surface-sunken);
+  color: var(--color-text-2);
+  font-size: 13px;
+  font-weight: var(--weight-bold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stepActive .stepNum {
+  background-color: var(--color-brand);
+  color: #FFFFFF;
+}
+
+.stepTitle {
+  font-size: 14px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+}
+
+.stepDesc {
+  font-size: 12px;
+  color: var(--color-text-3);
+}
+
+.stepArrow {
+  color: var(--color-text-3);
+}
+
+/* ── New Audit 2-Column Layout ──────────────────── */
+
+.newAuditGrid {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .newAuditGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.leftColStack,
+.rightColStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.sectionTag {
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text-3);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin-bottom: 4px;
+}
+
+.fieldGroup {
+  margin-top: var(--space-4);
+}
+
+.validationMsg {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: var(--weight-bold);
+  margin-top: 8px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.validationValid {
+  background-color: var(--color-success-soft);
+  color: var(--color-success-text);
+}
+
+.validationInvalid {
+  background-color: var(--color-danger-soft);
+  color: var(--color-danger-text);
+}
+
+/* ── Competitor Chips & Auto-Discover ───────────── */
+
+.compHeaderRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.compInputRow {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.compInputWrap {
+  flex: 1;
+}
+
+.compChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.compChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand-hover);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  font-weight: var(--weight-semibold);
+}
+
+.compRemoveBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: var(--color-brand-hover);
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 50%;
+}
+
+.compRemoveBtn:hover {
+  background-color: rgba(91, 33, 182, 0.15);
+}
+
+/* ── 3 Audit Depth Cards ────────────────────────── */
+
+.depthSection {
+  margin-bottom: var(--space-4);
+}
+
+.depthLabel {
+  font-size: 14px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.depthGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+@media (max-width: 640px) {
+  .depthGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.depthCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-surface);
+  cursor: pointer;
+  text-align: start;
+  font-family: inherit;
+  transition:
+    border-color var(--duration-fast) var(--ease-default),
+    background-color var(--duration-fast) var(--ease-default);
+}
+
+.depthCard:hover {
+  border-color: var(--color-brand);
+}
+
+.depthCardActive {
+  border-color: var(--color-brand);
+  background-color: var(--color-brand-tint);
+  box-shadow: 0 0 0 2px rgba(109, 40, 217, 0.12);
+}
+
+.depthTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 6px;
+}
+
+.depthTitle {
+  font-size: 15px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+}
+
+.recommendedPill {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-brand);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+}
+
+.depthSub {
+  font-size: 12.5px;
+  color: var(--color-text-2);
+  line-height: 1.4;
+}
+
+/* ── Collapsed Advanced Settings ────────────────── */
+
+.advancedSection {
+  border-top: 1px solid var(--color-divider);
+  padding-top: var(--space-3);
+}
+
+.advancedToggleBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background-color: var(--color-canvas);
+  color: var(--color-text-2);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+}
+
+.advancedToggleBtn:hover {
+  border-color: var(--color-brand);
+  color: var(--color-brand);
+}
+
+.advChevron {
+  transition: transform var(--duration-fast) var(--ease-default);
+}
+
+.advChevronOpen {
+  transform: rotate(180deg);
+}
+
+.advancedCard {
+  margin-top: var(--space-3);
+  background-color: var(--color-canvas);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: var(--space-4);
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-3);
+}
+
+/* ── Right Column: Language, Modules, Summary ───── */
+
+.rightBlock {
+  margin-top: var(--space-4);
+}
+
+.blockLabel {
+  font-size: 13px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  margin-bottom: 8px;
+}
+
+.langPillRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.langChoiceBtn {
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-canvas);
+  color: var(--color-text-2);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: var(--weight-bold);
+  cursor: pointer;
+}
+
+.langChoiceActive {
+  background-color: var(--color-brand-soft);
+  border-color: var(--color-brand);
+  color: var(--color-brand-hover);
+}
+
+.toggleList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--color-text);
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+.checkboxLabel:hover {
+  background-color: var(--color-surface-subtle);
+}
+
+.checkboxLabel input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--color-brand);
+}
+
+.summaryBox {
+  margin-top: var(--space-5);
+  margin-bottom: var(--space-5);
+  padding: 14px 16px;
+  border-radius: 14px;
+  background-color: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summaryTitle {
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text-3);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+.summaryRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13.5px;
+  color: var(--color-text-2);
+}
+
+.summaryMono {
+  font-family: 'IBM Plex Mono', monospace;
+  color: var(--color-brand-hover);
+}
+
+.errorSpacing {
+  margin-bottom: var(--space-4);
+}

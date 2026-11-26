@@ -1,0 +1,283 @@
+/* ==========================================================================
+   UnifiedReport — Page 7: Audit Report Reference Design
+   ========================================================================== */
+
+.headerBadges {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text-3);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+/* ── Overall Score Card (52px Hero Score + "What this means") ── */
+
+.overallHeroCard {
+  margin-bottom: var(--space-5);
+}
+
+.overallGrid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (max-width: 960px) {
+  .overallGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.overallLeft {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.bigScoreRow {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.bigScoreNum {
+  font-size: var(--text-metric-hero);
+  font-weight: var(--weight-bold);
+  color: var(--color-brand);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+.bigScoreOut {
+  font-size: 18px;
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-3);
+}
+
+.v2RefTag {
+  font-size: 12px;
+  color: var(--color-text-3);
+}
+
+.overallBarWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.overallBarTrack {
+  width: 100%;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, #FFE0E0 0%, #FFE9C7 50%, #DCF5E4 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.overallBarFill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--gradient-hero);
+}
+
+.overallBarLabels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: var(--weight-medium);
+  color: var(--color-text-3);
+}
+
+.whatThisMeansBox {
+  background-color: var(--color-tip-bg);
+  color: var(--color-tip-text);
+  border-radius: 14px;
+  padding: 18px 20px;
+  border: 1px solid rgba(180, 83, 9, 0.2);
+}
+
+.whatThisMeansHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: var(--weight-bold);
+  margin-bottom: 6px;
+}
+
+.whatThisMeansText {
+  font-size: 14.5px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ── 3-Card Score Breakdown ─────────────────────── */
+
+.breakdownHeader {
+  margin-bottom: var(--space-2);
+}
+
+.scoresGrid3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+@media (max-width: 960px) {
+  .scoresGrid3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sectionSpacing {
+  margin-bottom: var(--space-5);
+}
+
+/* ── Technical Checks Checklist (✔ All right / ⚠ Needs fix) ── */
+
+.checklistHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.cardTitle {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  margin: 0;
+}
+
+.cardSubtitle {
+  font-size: var(--text-helper);
+  color: var(--color-text-2);
+  margin-top: 2px;
+}
+
+.checklistRows {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.checkRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--color-divider);
+  background-color: var(--color-surface);
+}
+
+.checkRow:last-child {
+  border-bottom: none;
+}
+
+.checkRowLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.iconGreen {
+  color: var(--color-success);
+  flex-shrink: 0;
+}
+
+.iconAmber {
+  color: var(--color-warning);
+  flex-shrink: 0;
+}
+
+.checkRowLabel {
+  font-size: 15px;
+  font-weight: var(--weight-medium);
+  color: var(--color-text);
+}
+
+.checkStatusPill {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: var(--weight-bold);
+  white-space: nowrap;
+}
+
+.statusAllRight {
+  background-color: var(--color-success-soft);
+  color: var(--color-success-text);
+}
+
+.statusNeedsFix {
+  background-color: var(--color-warning-soft);
+  color: var(--color-warning-text);
+}
+
+/* ── Export Options Grid ────────────────────────── */
+
+.exportHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.exportGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-4);
+}
+
+.exportItem {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background-color: var(--color-canvas);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+}
+
+.exportItemHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.exportIcon {
+  color: var(--color-brand);
+  flex-shrink: 0;
+}
+
+.exportLabel {
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+}
+
+.exportDesc {
+  font-size: var(--text-helper);
+  color: var(--color-text-2);
+  margin-top: 4px;
+}
